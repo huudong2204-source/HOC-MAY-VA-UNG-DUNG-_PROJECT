@@ -1,0 +1,30 @@
+GHI CHU SUA CODE - RANDOM FOREST & Q-LEARNING
+
+Ban sua tap trung vao hai mo hinh hoc may theo yeu cau mon Hoc may va ung dung.
+
+1. Random Forest va Q-Learning dung chung mot trang thai giao thong
+   - RF du doan thoi gian theo trang thai hien tai (normal/moderate/severe).
+   - Q-Learning dung chi phi RF du doan trong cung trang thai de hoc chon tuyen.
+   - Tranh tinh huong card hien thoi gian RF normal nhung Q-Learning chon theo moderate/severe.
+
+2. Ket qua sau khi chay hoc may
+   - Danh sach tuyen duoc sap xep de tuyen Q-Learning de xuat hien dau.
+   - Hien thi RF predicted time va Q-value tren card.
+   - Danh dau tuyen duoc chon theo selected route ID, khong danh dau mac dinh tuyen dau tien.
+   - Thoi gian tren card sau khi chay la thoi gian RF du doan.
+
+3. Q-Learning
+   - Tang so episode mac dinh len 12000, epsilon giam dan theo episode.
+   - Khi Q-value bang nhau, uu tien tuyen co RF predicted time thap hon.
+
+4. Loai bo code trung lap
+   - Bo endpoint /api/evaluate khong duoc giao dien goi va co logic cham diem su co trung voi _route_score.
+   - Giữ _route_score lam ham cham diem duy nhat cho reroute.
+
+5. Kiem tra
+   - 9/9 unit tests pass.
+   - Python files compile.
+   - app.js passed node --check.
+   - Chua chay full Flask web app trong moi truong dong goi nay vi Flask khong co san trong runtime; can chay tren may co requirements.txt cua du an.
+
+Luu y: du lieu huan luyen Random Forest hien tai la du lieu tong hop mo phong, khong phai du lieu giao thong thuc te.
